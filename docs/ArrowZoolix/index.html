@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArrowZoolix — 3D Animal Puzzle for Android</title>
+<meta name="description" content="Rotate 18 animals, trace winding arrows and find the green exits. Explore the ArrowZoolix game guide, screenshots and Android support.">
+<link rel="icon" href="app-icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#042929;color:#fffaeb;font:17px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(92%,1110px);margin:auto}
+header,nav,footer,.brand{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}header,footer{justify-content:space-between;padding:22px 0}
+.brand{font-weight:850;font-size:22px;gap:10px;letter-spacing:-1px}img{display:block;max-width:100%;height:auto;border-radius:14px}
+a{color:#85f5ce;text-underline-offset:5px;overflow-wrap:anywhere}nav a,.brand{text-decoration:none;color:inherit}a:hover{color:#ffca51}nav,footer{font-size:15px}
+.hero{width:100%;border-radius:26px}
+h1,h2,h3{line-height:1.06;letter-spacing:-.045em;margin:.4em 0}h1{font-size:clamp(40px,5.4vw,74px)}h2{font-size:clamp(33px,4vw,49px)}h3{font-size:25px}
+p{color:#c6e2da;margin:.8em 0}section{padding:48px 0;border-bottom:1px solid #396260}
+.intro{text-align:center;padding-top:34px}.intro p{max-width:640px;margin:18px auto 24px;font-size:19px}
+.cta,button{display:inline-block;border:0;padding:13px 23px;background:#ffca51;color:#072626;border-radius:40px;text-decoration:none;font-weight:750;cursor:pointer}
+.cta:hover,button:hover{color:#042929;background:#85f5ce}
+small{font-size:13px;color:#85f5ce;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:32px}
+b{color:#ffca51}figure{margin:0;flex:0 0 min(70vw,252px);scroll-snap-align:start}figcaption{padding:10px 0;font-weight:650}
+.gallery{display:flex;overflow:auto;gap:20px;scroll-snap-type:x mandatory;scrollbar-color:#60cfb4 #134344;padding:12px 0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}button{padding:0;width:42px;height:42px;font-size:23px}
+.row div{white-space:nowrap}footer{padding-bottom:48px}footer a{margin-right:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:12px}header{gap:12px;padding:16px 0}nav{gap:16px}section{padding:32px 0}.hero{border-radius:15px}}
+</style>
+<header><a class="brand" href="./"><img src="app-icon.png" alt="" width="44" height="44">ArrowZoolix</a>
+<nav><a href="#guide">How to play</a><a href="#screens">Screenshots</a><a href="#support">Support</a></nav></header>
+<main>
+<img class="hero" src="feature-graphic.png" width="1024" height="500" alt="ArrowZoolix tiger with winding arrows in a jungle at sunset">
+<section class="intro"><small>3D animal puzzle · Android</small>
+<h1>Which arrow gets out first?</h1>
+<p>Follow a trail around a tiger’s paw or up a giraffe’s neck. Turn the animal to find the green exit and untangle the arrows one by one.</p>
+<a class="cta" href="#guide">Learn to play ↓</a>
+<!-- Replace the release status with the Play link when the listing goes live. -->
+<p id="release">Coming to Google Play</p>
+<template id="store"><a class="cta" href="https://play.google.com/store/apps/details?id=com.arrowzoolix.puzzle">Get it on Google Play ↗</a></template>
+</section>
+<section id="guide"><small>How to play</small><h2>Find a way through the tangle</h2>
+<div class="grid"><article><b>01</b><h3>Turn the animal</h3><p>Drag to rotate the model. Zoom in or lower the opacity to follow a line around the far side.</p></article>
+<article><b>02</b><h3>Look for green</h3><p>Trace the path back from a green exit. Amber gates are locked. Tap the nearest arrow with a clear path.</p></article>
+<article><b>03</b><h3>Follow the mint trail</h3><p>Watch the arrow unwind to reveal the next move. A blocked arrow costs a heart, so use a hint if you get stuck.</p></article></div></section>
+<section id="screens"><small>Inside the game</small><div class="row"><h2>Screenshots</h2><div><button aria-label="Previous screenshot">←</button> <button aria-label="Next screenshot">→</button></div></div>
+<div class="gallery" tabindex="0" aria-label="Gameplay screenshots" role="region">
+<figure><img src='01-wolf.webp' width='720' height='1280' alt='ArrowZoolix wolf game screen' loading='lazy'><figcaption>Wolf</figcaption></figure>
+<figure><img src='02-tiger.webp' width='720' height='1280' alt='ArrowZoolix tiger game screen' loading='lazy'><figcaption>Tiger</figcaption></figure>
+<figure><img src='03-fish.webp' width='720' height='1280' alt='ArrowZoolix fish game screen' loading='lazy'><figcaption>Fish</figcaption></figure>
+<figure><img src='04-giraffe.webp' width='720' height='1280' alt='ArrowZoolix giraffe game screen' loading='lazy'><figcaption>Giraffe</figcaption></figure>
+<figure><img src='05-panda.webp' width='720' height='1280' alt='ArrowZoolix panda game screen' loading='lazy'><figcaption>Panda</figcaption></figure>
+<figure><img src='06-classic.webp' width='720' height='1280' alt='ArrowZoolix classic game screen' loading='lazy'><figcaption>Classic</figcaption></figure>
+</div></section>
+<section><small>Game modes</small><h2>Pick your challenge</h2>
+<div class="grid"><article><h3>18 animals</h3><p>Explore the wings of a butterfly or a crocodile’s tail. Switch to Wildlife view to hide the arrows, hear animal calls and inspect the model.</p></article>
+<article><h3>Four difficulties</h3><p>Start with four exits in Trail or three in Wild. Expert moves the active exit after each turn. Master gives you two hearts and three hints.</p></article>
+<article><h3>17 classic shapes</h3><p>Try a flat board instead. Rotate the puzzle and slide the gates around its edge to line up an escape.</p></article></div></section>
+<section id="support"><small>Player support</small><h2>Need a hand?</h2>
+<p>Play offline without an account. Progress is saved on your device. The game includes ads between some levels. When available, an optional rewarded ad gives one extra heart. You can always restart for free.</p>
+<p>For help, email <a href="mailto:useadvancedictionary@gmail.com?subject=ArrowZoolix%20support">useadvancedictionary@gmail.com</a> with your device model, Android version and level.</p></section>
+</main>
+<footer><span>ArrowZoolix · USE Advance Dictionary</span><div><a href="privacy-policy.html">Privacy Policy</a><a href="account-deletion.html">Account and Data Deletion</a></div></footer>
+<script>
+const gallery=document.querySelector('.gallery');
+document.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
+const step=gallery.firstElementChild.offsetWidth+20;
+let left=gallery.scrollLeft+(i?step:-step);
+if(i&&gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-1)left=0;
+if(!i&&gallery.scrollLeft<1)left=gallery.scrollWidth;
+gallery.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+});
+</script></html>
