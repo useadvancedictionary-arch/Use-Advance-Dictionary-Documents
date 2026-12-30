@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="How to delete JewelHop Realms local game data and request deletion of support correspondence.">
+<meta name="description" content="Delete JewelHop Realms local data, disable optional advertising, manage Google-held records and request deletion of support information.">
 <title>Account and Data Deletion | JewelHop Realms</title>
 <style>:root{color-scheme:light;--navy:#112138;--navy2:#22324d;--ink:#213149;--muted:#536477;--mint:#d7f7ef;--emerald:#006c5c;--gold:#e9bd73;--line:#dce5eb;--paper:#f5f8fb}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{max-width:880px;margin:auto;padding:0 24px}.skip{position:absolute;left:12px;top:-100px;background:#fff;color:var(--navy);padding:10px;z-index:3}.skip:focus{top:12px}
@@ -19,25 +19,44 @@ main{margin:26px auto 36px}article{background:#fff;border:1px solid var(--line);
 <a href="release-notes.html">Release notes</a></nav></div></header>
 <main id="main-content" class="wrap"><article>
 <h1>Account and Data Deletion</h1>
-
-<p class="meta">Last updated: 30 December 2026 · Version 0.4.2</p>
-<div class="notice"><strong>No JewelHop Realms account exists to delete.</strong><p>The current Android game does not offer registration or game accounts, and it does not keep server-side game profiles. You can erase the game records stored on your device yourself and request deletion of any personal information you voluntarily sent to support.</p></div>
-<h2>1. Delete your locally stored game information</h2>
-<div class="notice warning"><strong>Permanent loss of progress:</strong><p>Clearing game storage removes saved levels, stars, scores, world unlocks, virtual rewards, companion customisations, local challenge records and settings from this installation. Export a backup first only if you intend to keep that information.</p></div>
-<ol><li>Open your Android device's <strong>Settings</strong>.</li><li>Choose <strong>Apps</strong> (or Manage apps), select <strong>JewelHop Realms</strong>.</li><li>Open <strong>Storage &amp; cache</strong> or <strong>Storage</strong>.</li><li>Tap <strong>Clear storage</strong> or <strong>Clear data</strong>, then confirm the device's warning. Clearing cache alone is not sufficient.</li><li>Alternatively, uninstall the game. Repeat the process on each device where you have installed it.</li></ol>
-<p>Menus may vary according to your Android version and device manufacturer. These steps delete local app data, not a remote account. If Android restores a backup after reinstallation, clear storage again and manage the separate backup settings.</p>
+<p class="meta">Last updated: 30 December 2026 · Android version 0.4.8 (version code 21)</p>
+<div class="notice"><strong>No JewelHop Realms account exists to delete.</strong><p>JewelHop Realms does not offer registration or maintain developer-hosted accounts or profiles. You can delete local game information yourself and ask the publisher to delete information you voluntarily sent to support. Optional Google AdMob test ads and the prepared, disabled Google Play Billing checkout are separate from a game account.</p></div>
+<h2>1. Delete locally stored information</h2>
+<div class="notice warning"><strong>Permanent loss of progress:</strong><p>Clearing app storage removes saved levels, stars, scores, world unlocks, virtual rewards, companion customisations, local challenge records, age-group selection, ad preferences, local reward counters, local consent storage and other settings from this installation. A local purchase entitlement, if present in a later purchase-enabled version, may also be cleared. Export a backup first only if you intend to keep that information.</p></div>
+<ol>
+<li>Open your Android device's <strong>Settings</strong>.</li>
+<li>Choose <strong>Apps</strong> (or Manage apps) and select <strong>JewelHop Realms</strong>.</li>
+<li>Open <strong>Storage &amp; cache</strong> or <strong>Storage</strong>.</li>
+<li>Tap <strong>Clear storage</strong> or <strong>Clear data</strong> and confirm. Clearing cache alone is not sufficient.</li>
+<li>Alternatively, uninstall the app. Repeat on each device where you have installed it.</li>
+</ol>
+<p>Menu names depend on Android version and manufacturer. These steps remove local app data, not a remote game account. If a backup restores information after reinstallation, clear storage again and manage the separate backup controls below.</p>
 <h2>2. Delete exported backups and other copies</h2>
-<p>If you previously exported a progress backup, use your device's Files app or selected storage provider to locate and delete the JSON backup file, including copies in Downloads, cloud folders, shared storage and trash or recycle bins as appropriate. If your device uses automatic Android backup, review its backup controls independently. Neither clearing app storage nor uninstalling guarantees removal of separate backups. We cannot access or remove your backup files remotely.</p>
-<h2>3. Request deletion of developer-held support information</h2>
-<p>If you sent personal information to the developer through email, you can request its deletion by using the button below or emailing <a href="mailto:useadvancedictionary@gmail.com">useadvancedictionary@gmail.com</a>.</p>
+<p>If you exported gameplay through Settings → Export, locate and delete the JSON files in your chosen storage location, including any copies in Downloads, cloud folders or shared storage. Remove them from trash or recycle bins as appropriate. Manage Android automatic backups separately in your device or Google Account backup settings. Clearing app data or uninstalling does not necessarily delete independently stored backups. We cannot access or erase your backups remotely.</p>
+<h2>3. Stop advertising and manage Google-held advertising data</h2>
+<p>If you previously enabled optional test advertising as an adult, open <strong>Settings → Ad preferences</strong> in the game and choose <strong>Turn ads off</strong>. You may also disable individual automatic ad placements. Use <strong>Google privacy choices</strong> where available. This prevents future requests via the optional advertising flow but does not delete information Google has already processed.</p>
+<p>To manage information independently held by AdMob, Google's consent service or other Google services, visit <a href="https://myaccount.google.com/data-and-privacy">Google Account data and privacy controls</a> and <a href="https://myadcenter.google.com/">My Ad Center</a>. Depending on your account, available controls and applicable law, use Google's settings or privacy request process to manage or request deletion of eligible data. The app's Advertising ID permissions are removed, and requests are non-personalized, but other technical and identifier information may still be processed. Deleting the game is not the same as deleting your Google Account or Google-held ad records. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+<h2>4. In-app purchases and Google Play records</h2>
+<p>Version 0.4.8 includes Google Play Billing for a planned one-time Remove Automatic Ads product, but checkout is disabled in the distributed test build. There is no completed payment to delete through this version's disabled checkout.</p>
+<p>For future enabled versions:</p>
+<ul>
+<li>Clearing app data or uninstalling the game does not cancel, refund or erase a Google Play transaction. A valid purchase may be eligible to restore through Google Play using the original purchasing account.</li>
+<li>Review any purchase in <a href="https://support.google.com/googleplay/answer/2850369">Google Play order history</a> and use <a href="https://support.google.com/googleplay/answer/15574897">Google Play refund help</a> for applicable refund requests. Payment and transaction records may be retained by Google for legitimate legal, financial, security or fraud-prevention purposes.</li>
+<li>For personal data held by Google rather than the game publisher, use <a href="https://myaccount.google.com/data-and-privacy">Google's privacy and data controls</a>. We cannot remotely erase Google-held payment records.</li>
+<li>To request deletion of purchase-related correspondence voluntarily sent to our support email, follow the next section. Do not send payment card information or purchase tokens.</li>
+</ul>
+<h2>5. Request deletion of developer-held support information</h2>
+<p>If you sent personal information to the publisher by email, you can request deletion using the button below or by emailing <a href="mailto:useadvancedictionary@gmail.com">useadvancedictionary@gmail.com</a>. A parent or guardian may contact us on behalf of a child.</p>
 <p><a class="button" href="mailto:useadvancedictionary@gmail.com?subject=JewelHop%20Realms%20data%20deletion">Request data deletion by email</a></p>
-<ol><li>Use the subject <strong>JewelHop Realms data deletion</strong>.</li><li>Where possible, send the request from the same email address used for the original support communication.</li><li>Identify the information you want deleted and, if you know it, the approximate date of the support message. A parent or guardian can contact us for a child.</li></ol>
-<p>You do not need a player ID, password, payment information or account credentials. We may request reasonable verification only where needed to protect your privacy. We will review the request, delete information when applicable and notify you of any relevant exceptions. We may retain only what is necessary to comply with legal obligations, security requirements or unresolved disputes. Any retained data will be limited to that purpose.</p>
-<h2>4. Google Play and other platform records</h2>
-<p>Removing JewelHop Realms does not delete your Google account, Google Play installation history, operating-system records or data held by storage providers that you chose. The current game does not use Google Play Billing or advertising services. For independent Google-held information, use <a href="https://myaccount.google.com/data-and-privacy">Google Account data and privacy controls</a> and your device's backup settings.</p>
-<h2>5. Contact</h2>
+<ol>
+<li>Use the subject <strong>JewelHop Realms data deletion</strong>.</li>
+<li>When possible, send the request from the same email address used for the previous support correspondence.</li>
+<li>Identify the information you want deleted and, if known, the approximate date of the message.</li>
+</ol>
+<p>No player ID, password, payment details or account credentials are required. We may request proportionate verification only when necessary to protect your information. We will review the request, delete information where applicable, and notify you of relevant exceptions. If retention is necessary for legal obligations, security or unresolved disputes, retained information will be limited to those purposes. We cannot erase data held independently by Google, GitHub, device manufacturers or your selected storage providers.</p>
+<h2>6. Contact</h2>
 <p><strong>Publisher:</strong> Badruddin<br><strong>Developer:</strong> USE Advance Dictionary<br><strong>Privacy and support:</strong> <a href="mailto:useadvancedictionary@gmail.com?subject=JewelHop%20Realms%20privacy">useadvancedictionary@gmail.com</a></p>
-<p>For the full explanation of data handling and retention, read the <a href="privacy-policy.html">JewelHop Realms Privacy Policy</a>.</p>
+<p>For details about optional advertising, consent, the prepared purchase integration and retention, read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
 </article></main>
 <footer><p>JewelHop Realms · Developer: USE Advance Dictionary · Publisher: Badruddin</p><p>© 2026 JewelHop Realms. Original project materials reserved, subject to applicable rights.</p></footer>
 </body>
