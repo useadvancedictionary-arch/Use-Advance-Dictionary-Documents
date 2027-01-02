@@ -7,7 +7,7 @@ filters.forEach(button => button.addEventListener('click', () => {
   const active = button.dataset.filter;
   filters.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
   cards.forEach(card => card.hidden = active !== 'all' && card.dataset.realmType !== active);
-  count.textContent = cards.filter(card => !card.hidden).length + ' realms shown';
+  count.textContent = cards.filter(card => !card.hidden).length + ' pictures shown';
 }));
 const dialog = document.getElementById('lightbox');
 const picture = document.getElementById('lightbox-picture');
