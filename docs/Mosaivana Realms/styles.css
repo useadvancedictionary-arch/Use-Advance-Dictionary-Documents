@@ -108,3 +108,6 @@ main{padding:32px 0 48px}.section-title{font-size:1.45rem;margin:0 0 12px;color:
  .content-main{padding:23px 0 36px}.help-modes{grid-template-columns:1fr}.footer-nav{gap:7px 12px}
 }
 .studio-preview img{height:auto;aspect-ratio:1;object-fit:cover}
+
+/* Six verified gameplay captures, including 1.2.0 Shape Swap and Nonogram. */
+@media(min-width:761px){.phone-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:980px;margin-inline:auto}.phone-card{max-width:290px}}
